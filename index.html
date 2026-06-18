@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Florence-X / Destination 2030 — Session Strategic Dashboard</title>
+  <meta name="description" content="Strategic dashboard for Florence-X, Destination 2030, and EDENA-governed ICU intelligence architecture." />
+  <style>
+    :root {
+      --bg: #08111f;
+      --panel: #101d31;
+      --panel-2: #14243c;
+      --text: #eef5ff;
+      --muted: #a9b8cc;
+      --line: rgba(255,255,255,.12);
+      --gold: #f5c76b;
+      --blue: #7cc7ff;
+      --green: #58d68d;
+      --yellow: #f4d03f;
+      --orange: #f39c12;
+      --red: #ff6b6b;
+      --shadow: 0 20px 60px rgba(0,0,0,.35);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(124,199,255,.22), transparent 34rem),
+        radial-gradient(circle at top right, rgba(245,199,107,.16), transparent 32rem),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    header {
+      padding: 72px 24px 42px;
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+    .eyebrow {
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: .18em;
+      font-weight: 700;
+      font-size: .78rem;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: clamp(2.4rem, 6vw, 5.2rem);
+      line-height: .98;
+      margin: 0 0 22px;
+      max-width: 1050px;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: clamp(1.08rem, 2vw, 1.35rem);
+      max-width: 900px;
+      margin: 0 0 34px;
+    }
+    .mantra {
+      display: inline-flex;
+      padding: 14px 18px;
+      border: 1px solid rgba(245,199,107,.45);
+      border-radius: 999px;
+      color: var(--gold);
+      background: rgba(245,199,107,.08);
+      font-weight: 700;
+    }
+    main { max-width: 1180px; margin: 0 auto; padding: 0 24px 80px; }
+    section { margin: 26px 0; }
+    .grid { display: grid; gap: 18px; }
+    .grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .card {
+      background: linear-gradient(180deg, rgba(255,255,255,.055), rgba(255,255,255,.025));
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+    .card h2, .card h3 { margin-top: 0; }
+    h2 { font-size: clamp(1.45rem, 3vw, 2.1rem); margin-bottom: 12px; }
+    h3 { color: var(--blue); margin-bottom: 8px; }
+    p { color: var(--muted); }
+    strong { color: var(--text); }
+    .kpi {
+      font-size: 2.4rem;
+      font-weight: 800;
+      color: var(--gold);
+      line-height: 1;
+    }
+    .label { color: var(--muted); font-size: .95rem; margin-top: 8px; }
+    table { width: 100%; border-collapse: collapse; overflow: hidden; border-radius: 16px; }
+    th, td { border-bottom: 1px solid var(--line); padding: 13px 12px; text-align: left; vertical-align: top; }
+    th { color: var(--gold); font-size: .82rem; text-transform: uppercase; letter-spacing: .08em; background: rgba(255,255,255,.04); }
+    td { color: var(--muted); }
+    td:first-child { color: var(--text); font-weight: 650; }
+    .pill { display: inline-block; padding: 5px 10px; border-radius: 999px; font-weight: 800; font-size: .82rem; color: #07111f; }
+    .green { background: var(--green); }
+    .yellow { background: var(--yellow); }
+    .orange { background: var(--orange); }
+    .red { background: var(--red); }
+    .flow {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .node {
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: var(--panel-2);
+      border: 1px solid var(--line);
+      font-weight: 800;
+    }
+    .arrow { color: var(--gold); font-weight: 900; }
+    ul { color: var(--muted); padding-left: 1.2rem; }
+    li { margin: 8px 0; }
+    code, pre {
+      background: rgba(0,0,0,.28);
+      color: #dbeafe;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+    }
+    code { padding: 2px 6px; }
+    pre { padding: 16px; overflow-x: auto; }
+    .footer { color: var(--muted); border-top: 1px solid var(--line); padding-top: 24px; margin-top: 36px; }
+    @media (max-width: 820px) { .grid.two, .grid.three { grid-template-columns: 1fr; } header { padding-top: 44px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="eyebrow">NAIO Institute · Florence-X · EDENA</div>
+    <h1>Session Strategic Dashboard</h1>
+    <p class="subtitle">This session converted Destination 2030 from a strategic thesis into the first runnable Florence-X Agent Harness: a nurse-led, EDENA-governed foundation for ICU intelligence on demand.</p>
+    <div class="mantra">Agents propose. Humans judge. Nurses steward.</div>
+  </header>
+
+  <main>
+    <section class="grid three">
+      <div class="card"><div class="kpi">5</div><div class="label">Florence-X agents created</div></div>
+      <div class="card"><div class="kpi">10</div><div class="label">Verification tests passed</div></div>
+      <div class="card"><div class="kpi">4</div><div class="label">EDENA tiers operationalized</div></div>
+    </section>
+
+    <section class="card">
+      <h2>North Star</h2>
+      <table>
+        <tr><th>Element</th><th>Session Definition</th></tr>
+        <tr><td>Strategic Question</td><td>If you built an ICU today with intelligence available on demand, what would the unit look like?</td></tr>
+        <tr><td>Operating Thesis</td><td>Florence-X is an ICU intelligence operating system, not a chatbot.</td></tr>
+        <tr><td>Governance Principle</td><td>Agents propose. Humans judge. Nurses steward.</td></tr>
+        <tr><td>Design Frame</td><td>Redesign roles, workflows, governance, learning, safety, operations, and nurse authority.</td></tr>
+        <tr><td>Immediate Artifact</td><td>Local Florence-X Agent Harness with EDENA tiering and planner/executor controls.</td></tr>
+      </table>
+    </section>
+
+    <section class="grid two">
+      <div class="card">
+        <h2>Strategic Purpose</h2>
+        <p>The purpose of this session was to build the first executable governance architecture for <strong>Florence-X as a nurse-led ICU intelligence operating system</strong>.</p>
+        <ul>
+          <li>Move beyond one-off chat interactions.</li>
+          <li>Organize intelligence into named operational agents.</li>
+          <li>Use EDENA as the risk and governance spine.</li>
+          <li>Require planning before execution.</li>
+          <li>Preserve human authority and nurse stewardship.</li>
+          <li>Block or sandbox high-risk healthcare, PHI, legal, compliance, or public-safety autonomy.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Operating Model</h2>
+        <p>The key architecture pattern established in this session:</p>
+        <div class="flow">
+          <div class="node">Planner</div><div class="arrow">→</div>
+          <div class="node">Executor</div><div class="arrow">→</div>
+          <div class="node">Governance</div><div class="arrow">→</div>
+          <div class="node">Memory</div><div class="arrow">→</div>
+          <div class="node">Community</div>
+        </div>
+        <p><strong>Meaning:</strong> Planner agents create bounded plans. Executor agents act only after a valid planning gate exists. Governance reviews risk tier, human authority, audit tags, and sandbox needs.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Major Accomplishments</h2>
+      <table>
+        <tr><th>#</th><th>Accomplishment</th><th>Status</th></tr>
+        <tr><td>1</td><td>Defined Destination 2030 as organizational redesign</td><td>Complete</td></tr>
+        <tr><td>2</td><td>Created Florence-X Agent Harness scaffold</td><td>Complete</td></tr>
+        <tr><td>3</td><td>Added five Florence-X agents</td><td>Complete</td></tr>
+        <tr><td>4</td><td>Integrated EDENA Green/Yellow/Orange/Red tiering</td><td>Complete</td></tr>
+        <tr><td>5</td><td>Added Planner → Executor → Governance control model</td><td>Complete</td></tr>
+        <tr><td>6</td><td>Added EDENA Planning Gate</td><td>Complete</td></tr>
+        <tr><td>7</td><td>Added Agent Passports</td><td>Complete</td></tr>
+        <tr><td>8</td><td>Added Florence Sandbox Policy</td><td>Complete</td></tr>
+        <tr><td>9</td><td>Added EDENA Risk Mapping & NAIO Action Plan documentation</td><td>Complete</td></tr>
+        <tr><td>10</td><td>Verified with runnable tests and CLI demos</td><td>Complete</td></tr>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Florence-X Agents Created</h2>
+      <table>
+        <tr><th>Agent</th><th>Internal Key</th><th>Purpose</th></tr>
+        <tr><td>Florence-Research</td><td><code>research</code></td><td>Evidence, benchmarks, literature, NAMOS intelligence</td></tr>
+        <tr><td>Florence-Education</td><td><code>education</code></td><td>SmartLearn, simulation, competency pathways</td></tr>
+        <tr><td>Florence-Governance</td><td><code>governance</code></td><td>EDENA risk review, ethics, audit, accountability</td></tr>
+        <tr><td>Florence-Policy</td><td><code>policy</code></td><td>Policy, compliance, standards, sandbox rules</td></tr>
+        <tr><td>Florence-Operations</td><td><code>unit_operations</code></td><td>ICU workflows, staffing support, throughput, handoffs, command center indicators</td></tr>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>EDENA Governance Spine</h2>
+      <table>
+        <tr><th>Tier</th><th>Meaning</th><th>Harness Behavior</th></tr>
+        <tr><td><span class="pill green">Green</span></td><td>Low-risk productivity, personal workflow, educational use</td><td>Allowed with audit tag</td></tr>
+        <tr><td><span class="pill yellow">Yellow</span></td><td>Operational automation affecting business processes</td><td>Allowed with owner/human review when needed</td></tr>
+        <tr><td><span class="pill orange">Orange</span></td><td>Multi-agent decision systems, external integrations, autonomous workflows requiring oversight</td><td>Requires oversight, audit trail, and planning gate before execution</td></tr>
+        <tr><td><span class="pill red">Red</span></td><td>Autonomous actions affecting finances, healthcare decisions, compliance, legal obligations, or public safety</td><td>Blocked until sandboxed and explicitly approved</td></tr>
+      </table>
+    </section>
+
+    <section class="grid two">
+      <div class="card">
+        <h2>EDENA Planning Gate</h2>
+        <p>Executor mode is blocked unless the following are complete:</p>
+        <pre>Goal
+Current State
+Constraints
+Next Action
+Success Criteria</pre>
+        <p>This is the key anti-spiral control: planner agents plan; executor agents execute; executors cannot proceed without a complete plan.</p>
+      </div>
+      <div class="card">
+        <h2>Verification Evidence</h2>
+        <p>Test command executed:</p>
+        <pre>python3 -m unittest discover -s tests -v</pre>
+        <p>Real result:</p>
+        <pre>Ran 10 tests in 0.000s
+
+OK</pre>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Strategic Translation</h2>
+      <table>
+        <tr><th>NAIO Element</th><th>Direction Established</th></tr>
+        <tr><td>Florence-X</td><td>ICU intelligence operating layer with governed agents</td></tr>
+        <tr><td>EDENA</td><td>Runtime governance kernel for risk tiering, review, blocking, and audit</td></tr>
+        <tr><td>SmartLearn</td><td>Education Agent and adaptive learning pathway layer</td></tr>
+        <tr><td>NAMOS</td><td>Service registry, model evaluation, research intelligence layer</td></tr>
+        <tr><td>NIN</td><td>Community, peer review, builder marketplace, shared workflow reuse</td></tr>
+        <tr><td>ICU Singularity</td><td>Command center and operational redesign pilot model</td></tr>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Highest Priority Next Projects</h2>
+      <table>
+        <tr><th>Priority</th><th>Project</th><th>EDENA Tier</th><th>Purpose</th></tr>
+        <tr><td>1</td><td>Florence Planner / Executor Architecture</td><td><span class="pill orange">Orange</span></td><td>Make planning mandatory before execution</td></tr>
+        <tr><td>2</td><td>EDENA Sandbox Framework</td><td><span class="pill red">Red</span></td><td>Prevent unsafe integration with PHI, EHR, email, storage, compliance systems</td></tr>
+        <tr><td>3</td><td>Florence Agent Registry & Passports</td><td><span class="pill yellow">Yellow</span></td><td>Register identity, scope, permissions, oversight, audit tags</td></tr>
+        <tr><td>4</td><td>Florence Agent Council</td><td><span class="pill orange">Orange</span></td><td>Multi-agent consensus and human approval model</td></tr>
+        <tr><td>5</td><td>ICU Singularity Command Center Dashboard</td><td><span class="pill green">Green</span></td><td>Visible operational dashboard for priorities, agents, projects, and learning</td></tr>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Decision Log</h2>
+      <table>
+        <tr><th>Decision</th><th>Rationale</th></tr>
+        <tr><td>Florence-X must move beyond chat</td><td>Chat does not create operational reliability, auditability, or governance.</td></tr>
+        <tr><td>EDENA is the governance spine</td><td>Safety-first, nurse-led, auditable AI deployment requires explicit tiering.</td></tr>
+        <tr><td>Planner and executor must be separated</td><td>Prevents runaway behavior and agent spirals.</td></tr>
+        <tr><td>Red-tier autonomy is blocked by default</td><td>Healthcare, PHI, finance, legal, compliance, and public safety require human authority.</td></tr>
+        <tr><td>Every agent needs a passport</td><td>Agents need identity, purpose, permissions, tier, oversight, and auditability.</td></tr>
+        <tr><td>Sandbox before integration</td><td>Prevents credential exposure, PHI leakage, and unsafe external actions.</td></tr>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>One-Sentence Session Summary</h2>
+      <p><strong>This session transformed Florence-X from a conceptual ICU AI vision into a runnable, EDENA-governed multi-agent harness that establishes the first operational spine for Destination 2030.</strong></p>
+    </section>
+
+    <div class="footer">
+      Public strategic dashboard. No patient data, PHI, secrets, credentials, or internal chat identifiers are included.
+    </div>
+  </main>
+</body>
+</html>
